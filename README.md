@@ -1,7 +1,7 @@
 I build tools and interfaces, mostly in TypeScript, Go, and Python.
 I like systems that are fast, small, and honest about what they do.
 
-🌐 [bayue.my.id](https://bayue.my.id) · 💼 [LinkedIn](https://www.linkedin.com/in/bayuerich/) · 🐙 [@mbayue](https://github.com/mbayue)
+🌐 [bayue.my.id](https://bayue.my.id) · 💼 [LinkedIn](https://www.linkedin.com/in/bayuerich/)
 
 ---
 
