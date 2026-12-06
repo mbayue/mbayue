@@ -1,3 +1,5 @@
+## Hi there 👋
+
 I build tools and interfaces, mostly in TypeScript, Go, and Python.
 I like systems that are fast, small, and honest about what they do.
 
@@ -11,11 +13,11 @@ I like systems that are fast, small, and honest about what they do.
 
 ### What I work with
 
-**Languages** — TypeScript · Go · Python · Java · Rust
-**Runtimes** — Bun · Node.js
-**Frameworks** — Spring Boot · NestJS
-**Data** — PostgreSQL · Redis · SQLite
-**Infra** — Docker · Cloudflare · AWS · Firebase
+- **Languages** — TypeScript · Go · Python · Java · Rust
+- **Runtimes** — Bun · Node.js
+- **Frameworks** — Spring Boot · NestJS
+- **Data** — PostgreSQL · Redis · SQLite
+- **Infra** — Docker · Cloudflare · AWS · Firebase
 
 ---
 
